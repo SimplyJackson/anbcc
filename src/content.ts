@@ -52,21 +52,6 @@ She provides in person and hybrid (virtual combined with in office) sessions. Cl
 As a Christian counselor, Taylor is happy to incorporate Christian elements with clients who wish to do so. `,
   },
   {
-    slug: "jennifer-day",
-    name: "Jennifer Day, LPC",
-    email: "jennifer@newbeginningcc.net",
-    credentials: "Counselor",
-    focus: "Individual",
-    image: "/assets/staff-3.jpg",
-    bio: `Jennifer's therapeutic approach is centered on helping clients overcome the challenges that interfere with their happiness, emotional well-being, and peace of mind. She believes every client is unique and provides an individualized approach tailored to each person's specific needs and goals.
-
-Creativity is often incorporated into therapy as a powerful tool for problem-solving, reducing anxiety, building self-esteem, and encouraging personal growth. Jennifer also utilizes art therapy to help clients express their thoughts and emotions through creative expression, especially when finding the right words feels difficult.
-
-Jennifer works with clients experiencing neurodivergence, anxiety, depression, and school-related challenges. She also supports women navigating major life transitions, including starting over after divorce, coping with the loss of a partner, and facing other significant life changes. Across every stage of the therapeutic journey, clients can expect compassion, clarity, practical guidance, and a supportive environment where healing and growth can flourish.
-
-`,
-  },
-  {
     slug: "jamey-savoie",
     name: "Jamey Savoie, LCSW",
     email: "jamey@newbeginningcc.net",
