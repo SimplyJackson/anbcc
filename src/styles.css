@@ -79,7 +79,7 @@ h2 { font-size: clamp(44px, 5.2vw, 76px); line-height: 1.02; margin-bottom: 0; }
 .section-heading { display: flex; justify-content: space-between; gap: 40px; align-items: end; margin-bottom: 70px; }
 .section-heading > p { max-width: 450px; line-height: 1.7; color: #63756e; margin-bottom: 4px; }
 .services .section-heading > p { color: #e1f4fc; }
-.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(255,255,255,.2); }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.2); }
 .service-card { padding: 30px 30px 32px 0; min-height: 340px; display: flex; flex-direction: column; border-right: 1px solid rgba(255,255,255,.2); margin-right: 30px; }
 .service-card:last-child { border-right: 0; margin-right: 0; }
 .service-number { font-size: 11px; letter-spacing: .14em; color: #bfe9fa; }
@@ -144,7 +144,8 @@ footer small { color: #c4e8f8; grid-column: 1 / -1; }
   .hero-art { min-height: 520px; }
   .intro, .approach, .contact, .team-invitation { grid-template-columns: 1fr; }
   .service-grid { grid-template-columns: 1fr 1fr; }
-  .service-card:nth-child(2) { border-right: 0; }
+  .service-card:nth-child(2) { border-right: 0; margin-right: 0; }
+  .service-card:last-child { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.2); }
   .team-grid { grid-template-columns: repeat(2, 1fr); }
   .practice-features { grid-template-columns: repeat(2, 1fr); }
   .practice-feature:nth-child(2) { border-right: 0; }
@@ -171,6 +172,7 @@ footer small { color: #c4e8f8; grid-column: 1 / -1; }
   .feature-icon { width: 48px; height: 48px; flex: 0 0 48px; }
   .feature-icon svg { width: 42px; height: 42px; }
   .service-card { border-right: 0; margin-right: 0; border-bottom: 1px solid rgba(255,255,255,.2); min-height: 280px; }
+  .service-card:last-child { border-top: 0; }
   .service-card h3 { margin-top: 45px; }
   .approach-visual { min-height: 470px; padding: 28px; }
   .portal-banner { margin: 0 18px; }
