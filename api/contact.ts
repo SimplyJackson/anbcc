@@ -1,4 +1,10 @@
-const RECIPIENT = "alice@newbeginningcc.net";
+// Temporary vacation coverage, January 8–17, 2027 (Louisiana/Central Standard Time).
+const VACATION_START = Date.parse("2027-01-08T00:00:00-06:00");
+const VACATION_END = Date.parse("2027-01-18T00:00:00-06:00");
+const getRecipient = (now = Date.now()) =>
+  now >= VACATION_START && now < VACATION_END
+    ? "taylor@newbeginningcc.net"
+    : "alice@newbeginningcc.net";
 const MEETING_METHODS = new Set(["In person", "Telehealth", "No preference"]);
 const COMMUNICATION_METHODS = new Set(["Phone call", "Email"]);
 
@@ -99,7 +105,7 @@ export default async function handler(req: RequestLike, res: ResponseLike) {
       },
       body: JSON.stringify({
         from,
-        to: [RECIPIENT],
+        to: [getRecipient()],
         reply_to: submission.email,
         subject: `New website inquiry from ${submission.firstName} ${submission.lastName}`,
         html,
