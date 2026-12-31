@@ -68,17 +68,6 @@ At the core of Jamey’s work is the belief that our thoughts, emotions, behavio
 `,
   },
   {
-    slug: "megan-moran",
-    name: "Megan Moran, APRN-CNP",
-    email: "megan@newbeginningcc.net",
-    credentials: "Nurse Practitioner",
-    focus: "Medication Management",
-    image: "/assets/staff-5.jpg",
-    bio: `Megan Moran is a board-certified Psychiatric Mental Health Nurse Practitioner dedicated to providing compassionate, evidence-based care for adolescents and adults. She earned her Master of Science in Nursing from Southeastern Louisiana University and has over seven years of nursing experience in emergency medicine, inpatient psychiatry, community mental health, and substance use treatment. 
-    
-    Megan treats a variety of mental health conditions, including anxiety, depression, ADHD, mood disorders, and substance use disorders. She believes in partnering with patients to create individualized treatment plans that combine medication management, education, and supportive care to help them achieve lasting mental wellness.`,
-  },
-  {
     slug: "devon-wilson",
     name: "Devon Wilson, PLPC",
     email: "devon@newbeginningcc.net",
